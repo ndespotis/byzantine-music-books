@@ -5,7 +5,7 @@
 ## Μουσική Κυψέλη Στεφάνου
 
 - [Τόμος Α΄](mousiki-kypseli-stefanou/tomos-a/README.md): 12 μήνες, 72 αρχεία
-- [Τόμος Γ΄](mousiki-kypseli-stefanou/tomos-g/README.md): 12 μήνες, 114 αρχεία
+- [Τόμος Γ΄](mousiki-kypseli-stefanou/tomos-g/README.md): 12 μήνες, Ιδιόμελα της δευτέρας Αναστάσεως και περιεχόμενα, 117 αρχεία
 
 ## Θρασύβουλος Στανίτσας
 
